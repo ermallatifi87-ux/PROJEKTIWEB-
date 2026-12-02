@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meister Rent | Regjistrohu</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar container">
+        <a href="index.html" class="logo">MEISTER <span>RENT</span></a>
+        <button class="menu-toggle">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="veturat.html">Veturat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="kontakt.html">Kontakti</a></li>
+          <li><a href="login.html">Kyçu</a></li>
+          <li><a class="active" href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="auth-main">
+      <form class="form-card auth-card" id="register-form">
+        <p class="eyebrow center">BËHU PJESË E JONËS</p>
+
+        <h1>Krijo llogari</h1>
+
+        <p class="auth-subtitle">Regjistrohu në Meister Rent.</p>
+
+        <label for="reg-name">Emri dhe mbiemri</label>
+        <input type="text" id="reg-name" placeholder="Emri juaj" required />
+
+        <label for="reg-email">Adresa elektronike</label>
+        <input
+          type="email"
+          id="reg-email"
+          placeholder="email@example.com"
+          required
+        />
+
+        <label for="reg-phone">Numri i telefonit</label>
+        <input
+          type="tel"
+          id="reg-phone"
+          placeholder="+383 4X XXX XXX"
+          required
+        />
+
+        <label for="reg-city">Qyteti</label>
+        <select id="reg-city" required>
+          <option value="">Zgjidhni qytetin</option>
+          <option>Prishtinë</option>
+          <option>Prizren</option>
+          <option>Pejë</option>
+          <option>Mitrovicë</option>
+          <option>Gjilan</option>
+          <option>Ferizaj</option>
+          <option>Vushtrri</option>
+        </select>
+
+        <label for="reg-password">Fjalëkalimi</label>
+
+        <div class="password-wrap">
+          <input
+            type="password"
+            id="reg-password"
+            minlength="6"
+            placeholder="Minimum 6 karaktere"
+            required
+          />
+          <button
+            type="button"
+            class="show-password"
+            data-target="reg-password"
+          >
+            Shfaq
+          </button>
+        </div>
+
+        <div class="radio-row">
+          <span>Si dëshironi të informoheni?</span>
+
+          <label>
+            <input type="radio" name="informimi" value="email" checked />
+            Email
+          </label>
+
+          <label>
+            <input type="radio" name="informimi" value="telefon" />
+            Telefon
+          </label>
+        </div>
+
+        <label class="check-label terms">
+          <input type="checkbox" required />
+          Pajtohem me kushtet e përdorimit.
+        </label>
+
+        <button type="submit" class="btn btn-primary full-btn">
+          Regjistrohu
+        </button>
+
+        <p class="form-message"></p>
+
+        <p class="auth-subtitle">
+          Keni llogari?
+          <a href="login.html">Kyçuni këtu</a>
+        </p>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="index.html" class="logo">MEISTER <span>RENT</span></a>
+        <p>© 2026 Meister Rent. Të gjitha të drejtat e rezervuara.</p>
+      </div>
+    </footer>
+  </body>
+</html>
